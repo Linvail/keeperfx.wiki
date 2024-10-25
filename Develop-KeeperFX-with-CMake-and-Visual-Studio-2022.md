@@ -3,7 +3,7 @@ In the **development** branch, you can develop with CMake and Visual Studio 2022
 # Install tools
 1. Visual Studio 2022 v17.11.5 or above versions.
 * Community or other commercial versions.
-* (Optional) Install clang-cl tools. See [this document](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) for details.
+* (Optional) Select clang-cl tools to install. See [this document](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) for details.
 2. CMake 3.30.5 or above versions.
 3. MSYS2 (msys2-x86_64-20240727.exe or newer)
 
