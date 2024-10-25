@@ -34,7 +34,7 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
 * Now you can start to play the game.
 * If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content.
 
-`
+```
 {
   "version": "0.2.1",
   "defaults": {},
@@ -57,4 +57,4 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
     }
   ]
 }
-`
+```
