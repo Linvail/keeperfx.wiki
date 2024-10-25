@@ -16,8 +16,8 @@ pacman -S mingw-w64-i686-gdb
 # Start VS and open the keeperfx project folder.
 * Visual Studio 2022 is supposed to configure the CMake immediately. Please wait for it to finish.
 * If you are new to CMake and VS 2022, I suggest that you read [this document](https://learn.microsoft.com/en-us/cpp/build/cmake-presets-vs?view=msvc-170).
-Now, only x86-MinGW32-Debug or x86-MinGW32-Release can build a playable game.
+* Now, only x86-MinGW32-Debug or x86-MinGW32-Release can build a playable game.
 ![image](https://github.com/user-attachments/assets/f663c1ad-a198-4fc1-a1ae-d6f69ee923bb)
-You can choose the **standard** or **heavylog **target.
+* You can choose the **standard** or **heavylog **target.
 ![image](https://github.com/user-attachments/assets/3c2cfcdd-0561-49a5-b841-39980e5e7156)
 
