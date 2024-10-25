@@ -67,4 +67,13 @@ The explanation of the args below.
   ]
 }
 ```
-* Click F5 to start debugging.
+* In VS 2022, click F5 to start debugging.
+
+# Troubleshooting
+* CMake configure failed.
+> Try these approaches:
+1. Examine the Error List window. Fix all errors in CMakeLists.txt and CMakePresets.json if you modified them.
+2. In the Project menu, click "Delete Cache and Reconfigure".
+3. Close VS and delete the problematic configuration folder under out/build. Start VS again.
+
+
