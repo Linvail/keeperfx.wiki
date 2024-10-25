@@ -32,7 +32,7 @@ pacman -S mingw-w64-i686-gdb
 * You must have a playable game folder. See this [page](https://github.com/dkfans/keeperfx/wiki).
 * Assume you built x86-MinGW32-Debug/standard configuration, you should see keeperfx.exe, keeperfx.map, and many DLL files under out\build\x86-MinGW32-Debug.
 * Copy keeperfx.exe, keeperfx.map, and all DLL files to your game folder.
-* If you didn't add "C:\msys64\mingw32\bin" to your PATH environment variables, copy ibgcc_s_dw2-1.dll and libwinpthread-1.dll to the game folder.
+* If you didn't add "C:\msys64\mingw32\bin" to your PATH environment variables, copy **ibgcc_s_dw2-1.dll** and **libwinpthread-1.dll** to the game folder.
 * Now you can start to play the game.
 * If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content and fill in the content within <>.
 ```
