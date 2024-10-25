@@ -34,25 +34,25 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
 * Now you can start to play the game.
 * If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content.
 
-{
-  "version": "0.2.1",
-  "defaults": {},
-  "configurations": [
-    {
-      "type": "default",
-      "project": "CMakeLists.txt",
-      "projectTarget": "<the exe you want to start - keeperfx.exe or keeperfx_hvlog.exe>",
-      "name": "keeperfx_hvlog.exe",
-      "currentDir": "<your game folder>",
-      "cwd": "<your game folder>",
-      "args": [
-        "-level",
-        "00001",
-        "-campaign",
-        "personal",
-        "-nointro",
-        "-alex"
-      ]
-    }
-  ]
-}
+`{`
+  `"version": "0.2.1",`
+  `"defaults": {},`
+  `"configurations": [`
+    `{`
+      `"type": "default",`
+      `"project": "CMakeLists.txt",`
+      `"projectTarget": "<the exe you want to start - keeperfx.exe or keeperfx_hvlog.exe>",`
+      `"name": "keeperfx_hvlog.exe",`
+      `"currentDir": "<your game folder>",`
+      `"cwd": "<your game folder>",`
+      `"args": [`
+        `"-level",`
+        `"00001",`
+        `"-campaign",`
+        `"personal",`
+        `"-nointro",`
+        `"-alex"`
+      `]`
+    `}`
+  `]`
+`}`
