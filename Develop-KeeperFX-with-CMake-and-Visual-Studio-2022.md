@@ -9,9 +9,9 @@ In the **development** branch, you can develop with CMake and Visual Studio 2022
 
 # Install packages for MSYS2.
 Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install these packages by the _pacman_.
-pacman -S make gettext base-devel
-pacman -S mingw-w64-i686-gcc
-pacman -S mingw-w64-i686-gdb
+* pacman -S make gettext base-devel
+* pacman -S mingw-w64-i686-gcc
+* pacman -S mingw-w64-i686-gdb
 
 # Start VS and open the keeperfx project folder.
 * Visual Studio 2022 is supposed to configure the CMake immediately. Please wait for it to finish.
