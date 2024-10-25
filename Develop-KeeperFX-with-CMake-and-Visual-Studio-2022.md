@@ -9,12 +9,13 @@ In the **development** branch, you can develop with CMake and Visual Studio 2022
 
 # Install packages for MSYS2.
 Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install these packages by the _pacman_.
-`pacman -S make gettext base-devel`
-`pacman -S mingw-w64-i686-gcc`
-`pacman -S mingw-w64-i686-gdb`
+pacman -S make gettext base-devel
+pacman -S mingw-w64-i686-gcc
+pacman -S mingw-w64-i686-gdb
 
-# Start Visual Studio 2022 and open the keeperfx project folder.
+# Start VS and open the keeperfx project folder.
 * Visual Studio 2022 is supposed to configure the CMake immediately. Please wait for it to finish.
+* If you are new to CMake and VS 2022, I suggest that you read [this document](https://learn.microsoft.com/en-us/cpp/build/cmake-presets-vs?view=msvc-170).
 Now, only x86-MinGW32-Debug or x86-MinGW32-Release can build a playable game.
 ![image](https://github.com/user-attachments/assets/f663c1ad-a198-4fc1-a1ae-d6f69ee923bb)
 You can choose the **standard** or **heavylog **target.
