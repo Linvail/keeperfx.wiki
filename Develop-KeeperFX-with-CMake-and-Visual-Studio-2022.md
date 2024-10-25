@@ -34,15 +34,7 @@ pacman -S mingw-w64-i686-gdb
 * Copy keeperfx.exe, keeperfx.map, and all DLL files to your game folder.
 * If you didn't add "C:\msys64\mingw32\bin" to your PATH environment variables, copy ibgcc_s_dw2-1.dll and libwinpthread-1.dll to the game folder.
 * Now you can start to play the game.
-* If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content.
-You can specify the starting arguments in the **args** array.
-The explanation of the args below.
-```
-"-alex" - enable cheat menu.
-"-nointro" - Skip intro videos.
-"-level", "00001", "-campaign", "personal" - Directly enter the 00001 map of the personal campaign.
-"-level", "00001", "-campaign", "keeporig" - Directly enter the 00001 map of the original keeper campaign.
-```
+* If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content and fill in the content within <>.
 ```
 {
   "version": "0.2.1",
@@ -52,7 +44,7 @@ The explanation of the args below.
       "type": "default",
       "project": "CMakeLists.txt",
       "projectTarget": "<keeperfx.exe or keeperfx_hvlog.exe>",
-      "name": "keeperfx_hvlog.exe",
+      "name": "<keeperfx.exe or keeperfx_hvlog.exe>",
       "currentDir": "<your game folder>",
       "cwd": "<your game folder>",
       "args": [
@@ -66,6 +58,14 @@ The explanation of the args below.
     }
   ]
 }
+```
+You can specify the starting arguments in the **args** array.
+The explanation of the args below.
+```
+"-alex" - enable cheat menu.
+"-nointro" - Skip intro videos.
+"-level", "00001", "-campaign", "personal" - Directly enter the 00001 map of the personal campaign.
+"-level", "00001", "-campaign", "keeporig" - Directly enter the 00001 map of the original keeper campaign.
 ```
 * In VS 2022, select the target to debug and click F5 to start debugging.
 ![image](https://github.com/user-attachments/assets/88fcddcc-7e3d-46ae-a007-e2a8ec2f6300)
