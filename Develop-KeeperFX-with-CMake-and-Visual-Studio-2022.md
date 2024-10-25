@@ -67,7 +67,9 @@ The explanation of the args below.
   ]
 }
 ```
-* In VS 2022, click F5 to start debugging.
+* In VS 2022, select the target to debug and click F5 to start debugging.
+![image](https://github.com/user-attachments/assets/88fcddcc-7e3d-46ae-a007-e2a8ec2f6300)
+
 
 # Troubleshooting
 * CMake configure failed.
