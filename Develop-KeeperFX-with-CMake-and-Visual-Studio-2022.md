@@ -80,6 +80,8 @@ The explanation of the args below.
 
 # Technical information
 * The MinGW32 program additionally requires _**libgcc_s_dw2-1.dll**_ and _**libwinpthread-1.dll**_, which can be found in C:\msys64\mingw32\bin. Changing _**VCPKG_TARGET_TRIPLET**_ to _**x86-mingw-static**_ could link these libs statically but it would also link all libs statically, resulting in very big exe files.
+* Now the zlib is a submodule in the codebase. However, it is not used to build the main zlib library. It is only used for contrib/minizip.
+If we use it to build the main zlib library, the CMake will delete the zconf.h, causing the original Makefile build system to fail (unless we add it back first).
 
 # Known issues
 * FTEST_DEBUG and CUnit-related code are not built.
