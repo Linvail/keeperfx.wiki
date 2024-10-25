@@ -15,9 +15,44 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
 
 # Start VS and open the keeperfx project folder.
 * Visual Studio 2022 is supposed to configure the CMake immediately. Please wait for it to finish.
-* If you are new to CMake and VS 2022, I suggest that you read [this document](https://learn.microsoft.com/en-us/cpp/build/cmake-presets-vs?view=msvc-170).
+* If you are new to CMake and VS 2022, I suggest reading [this document](https://learn.microsoft.com/en-us/cpp/build/cmake-presets-vs?view=msvc-170).
 * Now, only x86-MinGW32-Debug or x86-MinGW32-Release can build a playable game.
 ![image](https://github.com/user-attachments/assets/f663c1ad-a198-4fc1-a1ae-d6f69ee923bb)
+
 * You can choose the **standard** or **heavylog **target.
 ![image](https://github.com/user-attachments/assets/3c2cfcdd-0561-49a5-b841-39980e5e7156)
 
+* Use buttons in the Build menu to build or clean the project.
+* In the Project menu, you can delete the CMake cache and re-configure.
+* All outputs are put under the **out\build** folder of your project root.
+
+# Run and Debugging
+* You must have a playable game folder. See this [instructions](https://github.com/dkfans/keeperfx/wiki).
+* Assume you built x86-MinGW32-Debug/standard configuration, you should see keeperfx.exe, keeperfx.map, and many DLL files under out\build\x86-MinGW32-Debug.
+* Copy keeperfx.exe, keeperfx.map, and all DLL files to your game folder.
+* If you didn't add "C:\msys64\mingw32\bin" to your PATH environment variables, copy ibgcc_s_dw2-1.dll and libwinpthread-1.dll to the game folder.
+* Now you can start to play the game.
+* If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content.
+
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "<the exe you want to start - keeperfx.exe or keeperfx_hvlog.exe>",
+      "name": "keeperfx_hvlog.exe",
+      "currentDir": "<your game folder>",
+      "cwd": "<your game folder>",
+      "args": [
+        "-level",
+        "00001",
+        "-campaign",
+        "personal",
+        "-nointro",
+        "-alex"
+      ]
+    }
+  ]
+}
