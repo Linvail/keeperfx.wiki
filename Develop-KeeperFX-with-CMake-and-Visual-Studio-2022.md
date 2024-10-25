@@ -9,9 +9,11 @@ In the **development** branch, you can develop with CMake and Visual Studio 2022
 
 # Install packages for MSYS2.
 Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install these packages by the _pacman_.
-* pacman -S make gettext base-devel
-* pacman -S mingw-w64-i686-gcc
-* pacman -S mingw-w64-i686-gdb
+```
+pacman -S make gettext base-devel
+pacman -S mingw-w64-i686-gcc
+pacman -S mingw-w64-i686-gdb
+```
 
 # Start VS and open the keeperfx project folder.
 * Visual Studio 2022 is supposed to configure the CMake immediately. Please wait for it to finish.
@@ -33,7 +35,12 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
 * If you didn't add "C:\msys64\mingw32\bin" to your PATH environment variables, copy ibgcc_s_dw2-1.dll and libwinpthread-1.dll to the game folder.
 * Now you can start to play the game.
 * If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content.
-
+You can specify the starting arguments in the **args** array.
+The explanation of the args below.
+"-alex" - enable cheat menu.
+"-nointro" - Skip intro videos.
+"-level", "00001", "-campaign", "personal" - Directly enter the 00001 map of the personal campaign.
+"-level", "00001", "-campaign", "keeporig" - Directly enter the 00001 map of the original keeper campaign.
 ```
 {
   "version": "0.2.1",
@@ -42,10 +49,10 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
     {
       "type": "default",
       "project": "CMakeLists.txt",
-      "projectTarget": "keeperfx_hvlog.exe",
+      "projectTarget": "<keeperfx.exe or keeperfx_hvlog.exe>",
       "name": "keeperfx_hvlog.exe",
-      "currentDir": "E:\\Games\\keeperfx_clang",
-      "cwd": "E:\\Games\\keeperfx_clang",
+      "currentDir": "<your game folder>",
+      "cwd": "<your game folder>",
       "args": [
         "-level",
         "00001",
@@ -58,3 +65,4 @@ Open **msys2_shell.cmd** in C:\msys64 (your MSYS2 installation), and install the
   ]
 }
 ```
+* Click F5 to start debugging.
