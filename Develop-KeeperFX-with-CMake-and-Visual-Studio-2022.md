@@ -37,10 +37,12 @@ pacman -S mingw-w64-i686-gdb
 * If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content.
 You can specify the starting arguments in the **args** array.
 The explanation of the args below.
+```
 "-alex" - enable cheat menu.
 "-nointro" - Skip intro videos.
 "-level", "00001", "-campaign", "personal" - Directly enter the 00001 map of the personal campaign.
 "-level", "00001", "-campaign", "keeporig" - Directly enter the 00001 map of the original keeper campaign.
+```
 ```
 {
   "version": "0.2.1",
