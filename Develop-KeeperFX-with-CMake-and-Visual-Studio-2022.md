@@ -78,4 +78,11 @@ The explanation of the args below.
 2. In the Project menu, click "Delete Cache and Reconfigure".
 3. Close VS and delete the problematic configuration folder under out/build. Start VS again.
 
+# Technical information
+* The MinGW32 program additionally requires libgcc_s_dw2-1.dll and libwinpthread-1.dll, which can be found in C:\msys64\mingw32\bin. Changing "VCPKG_TARGET_TRIPLET" to "x86-mingw-static" could link these libs statically but it would also link all libs statically, resulting in very big exe files.
+
+# Known issues
+* FTEST_DEBUG and CUnit-related code are not built.
+
+
 
