@@ -34,7 +34,7 @@ pacman -S mingw-w64-i686-gdb
 * Copy _**keeperfx.exe**_, _**keeperfx.map**_, and all DLL files to your game folder.
 * If you didn't add "C:\msys64\mingw32\bin" to your PATH environment variables, copy **_ibgcc_s_dw2-1.dll_** and **_libwinpthread-1.dll_** to the game folder.
 * Now you can start to play the game.
-* If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root. Enter the following content and fill in the content within <>.
+* If you want to start it with the VS debugger, create **launch.vs.json** under **.vs** folder of your project root and enter the following content.
 ```
 {
   "version": "0.2.1",
@@ -43,8 +43,8 @@ pacman -S mingw-w64-i686-gdb
     {
       "type": "default",
       "project": "CMakeLists.txt",
-      "projectTarget": "<keeperfx.exe or keeperfx_hvlog.exe>",
-      "name": "<keeperfx.exe or keeperfx_hvlog.exe>",
+      "projectTarget": "keeperfx_hvlog.exe",
+      "name": "keeperfx_hvlog.exe",
       "currentDir": "<your game folder>",
       "cwd": "<your game folder>",
       "args": [
@@ -55,12 +55,34 @@ pacman -S mingw-w64-i686-gdb
         "-nointro",
         "-alex"
       ]
+    },
+    {
+        "type": "cppdbg",
+        "project": "CMakeLists.txt",
+        "projectTarget": "keeperfx_hvlog.exe",
+        "name": "keeperfx_hvlog.exe (gdb)",
+        "currentDir": "<your game folder>",
+        "cwd": "<your game folder>",
+        "args": [
+            "-level",
+            "00001",
+            "-campaign",
+            "personal",
+            "-nointro",
+            "-alex"
+        ],
+        "program": "${debugInfo.target}",
+        "MIMode": "gdb",
+        "miDebuggerPath": "C:\\msys64\\mingw32\\bin\\gdb.exe",
+        "externalConsole": true
     }
   ]
 }
 ```
+Fill in your your game folder.
+
 You can specify the starting arguments in the **args** array.
-The explanation of the args below.
+The above args are explained below.
 ```
 "-alex" - enable cheat menu.
 "-nointro" - Skip intro videos.
@@ -68,7 +90,9 @@ The explanation of the args below.
 "-level", "00001", "-campaign", "keeporig" - Directly enter the 00001 map of the original keeper campaign.
 ```
 * In VS 2022, select the target to debug and click F5 to start debugging.
-![image](https://github.com/user-attachments/assets/88fcddcc-7e3d-46ae-a007-e2a8ec2f6300)
+Since only MingGW is working for now, you should choose "keeperfx_hvlog.exe (gdb)".
+The keeperfx_hvlog.exe is for MSVC/Clang-cl.
+![image](https://github.com/user-attachments/assets/89626e80-71ee-4fd2-9f35-b0be5cdaa62a)
 
 
 # Troubleshooting
