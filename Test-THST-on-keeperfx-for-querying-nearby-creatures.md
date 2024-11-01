@@ -22,9 +22,11 @@ https://github.com/tuxalin/THST
 * Time Mage is granted RANGED_SPEED.
 
 ## Code to measure:
-update() function in main.cpp (within gameplay_loop_logic()).
+Measure the elapsed time of update() function in main.cpp (within gameplay_loop_logic()).
+Calculate the average.
+
 ## Period to measurement:
-game turn 100 ~ 1600 (total 1500 turns).
+During game turn 100 ~ 1600 (total 1500 turns).
 
 ## Test computer:
 * CPU 12th Gen Intel(R) Core(TM) i5-12500
