@@ -24,7 +24,7 @@ https://github.com/tuxalin/THST
 ## Code to measure:
 Measure the elapsed time of update() function in main.cpp (within gameplay_loop_logic()).
 
-Calculate the average.
+Calculate the average among a period of time.
 
 ## Period to measurement:
 During game turn 100 ~ 1600 (total 1500 turns).
