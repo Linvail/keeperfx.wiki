@@ -4,11 +4,18 @@ THST: Templated hierarchical spatial trees designed for high-performance and hie
 
 https://github.com/tuxalin/THST
 
+## The idea of using THST:
+* Use THST to build an R-tree of creatures at every turn.
+* Use THST to query the nearest creatures in the visual range of the specified creature.
+* Cache the above results in one game turn. The results can be used for different ranged buffs and different locations of code.
+
 ## Test map:
 * Player 0: 10 Avatars, 10 Vampires, 10 Druids, 10 Dark mistresses, 50 Imps. Imps are level 1, the others are level 10.
 * Player 1: 50 Imps. Imps are level 1.
 * Player 2: 10 Warlocks, 10 Witches, 10 Druids, 10 Wizards, 50 Imps. Imps are level 1, the others are level 10.
 * Hero player: 5 Druids, 5 Witches, 5 Wizards, 5 Archers, 5 Time Mages, 5 Fairies, 10 Monks. All are level 10.
+
+270 creatures in total.
 
 * Druid is granted RANGED_HEAL.
 * Wizard is granted RANGED_REBOUND and RANGED_HEAL.
@@ -34,9 +41,5 @@ Roughly **17.17%** improvement.
 
 If more creatures get ranged buff skills, the improvement will be greater.
 
-## The idea of using THST:
-* Use THST to build an R-tree of creatures at every turn.
-* Use THST to query the nearest creatures in the visual range of the specified creature.
-* Cache the above results in one game turn. The results can be used for different ranged buffs and different locations of code.
 
 
