@@ -33,3 +33,10 @@ After the change, the average is **5541** (in microseconds).
 Roughly **17.17%** improvement.
 
 If more creatures get ranged buff skills, the improvement will be greater.
+
+## The idea of using THST:
+* Use THST to build an R-tree of creatures at every turn.
+* Use THST to query the nearest creatures in the visual range of the specified creature.
+* Cache the above results in one game turn. The results can be used for different ranged buffs and different locations of code.
+
+
