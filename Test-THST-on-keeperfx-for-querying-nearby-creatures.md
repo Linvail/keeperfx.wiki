@@ -24,9 +24,12 @@ game turn 100 ~ 1600 (total 1500 turns).
 * 32 GB RAM
 
 ## Result:
-Before the change, the commit Id: 6e617711db88f9e72343a203946bdb048618e062 (development branch of Linvail/keeperfx)
-The average time spent among 1500 turns is **6690** (in microseconds).
-After the change, The average time spent among 1500 turns is **5541** (in microseconds).
+Base commit Id: 6e617711db88f9e72343a203946bdb048618e062 (development branch of Linvail/keeperfx)
+
+Before the change, the average time spent is **6690** (in microseconds).
+
+After the change, the average is **5541** (in microseconds).
+
 Roughly **17.17%** improvement.
 
-
+If more creatures get ranged buff skills, the improvement will be greater.
