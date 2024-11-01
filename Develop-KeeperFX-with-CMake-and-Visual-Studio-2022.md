@@ -5,7 +5,6 @@ In the **development** branch, you can develop with CMake and Visual Studio 2022
 * Community or other commercial versions.
 * At least select "**Desktop development with C++**" and "**Windows application development**" components.
 * In the "Individual components" tab, enter "CMake" to ensure it is selected.
-* (Optional) Select clang-cl tools to install. See [this document](https://learn.microsoft.com/en-us/cpp/build/clang-support-msbuild?view=msvc-170) for details.
 2. CMake 3.30.5 or above versions.
 3. MSYS2 (msys2-x86_64-20240727.exe or newer)
 
@@ -44,22 +43,6 @@ pacman -S mingw-w64-i686-gdb
   "defaults": {},
   "configurations": [
     {
-      "type": "default",
-      "project": "CMakeLists.txt",
-      "projectTarget": "keeperfx_hvlog.exe",
-      "name": "keeperfx_hvlog.exe",
-      "currentDir": "<your game folder>",
-      "cwd": "<your game folder>",
-      "args": [
-        "-level",
-        "00001",
-        "-campaign",
-        "personal",
-        "-nointro",
-        "-alex"
-      ]
-    },
-    {
         "type": "cppdbg",
         "project": "CMakeLists.txt",
         "projectTarget": "keeperfx_hvlog.exe",
@@ -93,8 +76,7 @@ The above args are explained below.
 "-level", "00001", "-campaign", "keeporig" - Directly enter the 00001 map of the original keeper campaign.
 ```
 * In VS 2022, select the target to debug and click F5 to start debugging.
-Since only MingGW is working for now, you should choose "keeperfx_hvlog.exe (gdb)".
-The keeperfx_hvlog.exe is for MSVC/Clang-cl.
+Choose "keeperfx_hvlog.exe (gdb)". MinGW can only be debugged by gdb.
 ![image](https://github.com/user-attachments/assets/89626e80-71ee-4fd2-9f35-b0be5cdaa62a)
 
 
@@ -112,6 +94,3 @@ If we use it to build the main zlib library, the CMake will delete the zconf.h, 
 
 # Known issues
 * FTEST_DEBUG and CUnit-related code are not built.
-
-
-
