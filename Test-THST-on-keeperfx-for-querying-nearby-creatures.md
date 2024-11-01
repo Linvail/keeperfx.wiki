@@ -23,6 +23,7 @@ https://github.com/tuxalin/THST
 
 ## Code to measure:
 Measure the elapsed time of update() function in main.cpp (within gameplay_loop_logic()).
+
 Calculate the average.
 
 ## Period to measurement:
