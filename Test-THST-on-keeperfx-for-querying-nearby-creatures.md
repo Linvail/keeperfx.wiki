@@ -1,0 +1,32 @@
+To address https://github.com/Linvail/keeperfx/issues/3, I want to incorporate THST.
+
+THST: Templated hierarchical spatial trees designed for high-performance and hierarchical spatial partitioning use cases.
+
+https://github.com/tuxalin/THST
+
+## Test map:
+* Player 0: 10 Avatars, 10 Vampires, 10 Druids, 10 Dark mistresses, 50 Imps. Imps are level 1, the others are level 10.
+* Player 1: 50 Imps. Imps are level 1.
+* Player 2: 10 Warlocks, 10 Witches, 10 Druids, 10 Wizards, 50 Imps. Imps are level 1, the others are level 10.
+* Hero player: 5 Druids, 5 Witches, 5 Wizards, 5 Archers, 5 Time Mages, 5 Fairies, 10 Monks. All are level 10.
+
+* Druid is granted RANGED_HEAL.
+* Wizard is granted RANGED_REBOUND and RANGED_HEAL.
+* Time Mage is granted RANGED_SPEED.
+
+## Code to measure:
+update() function in main.cpp (within gameplay_loop_logic()).
+## Period to measurement:
+game turn 100 ~ 1600 (total 1500 turns).
+
+## Test computer:
+* CPU 12th Gen Intel(R) Core(TM) i5-12500
+* 32 GB RAM
+
+## Result:
+Before the change, the commit Id: 6e617711db88f9e72343a203946bdb048618e062 (development branch of Linvail/keeperfx)
+The average time spent among 1500 turns is **6690** (in microseconds).
+After the change, The average time spent among 1500 turns is **5541** (in microseconds).
+Roughly **17.17%** improvement.
+
+
