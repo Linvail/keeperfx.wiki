@@ -44,8 +44,6 @@ Include these commits:
 
 
 ## Result:
-Base commit Id: 6e617711db88f9e72343a203946bdb048618e062 (development branch of Linvail/keeperfx)
-
 Before the change, the average time spent is **6690** (in microseconds).
 
 After the change, the average is **5541** (in microseconds).
