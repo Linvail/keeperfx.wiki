@@ -33,6 +33,16 @@ During game turn 100 ~ 1600 (total 1500 turns).
 * CPU 12th Gen Intel(R) Core(TM) i5-12500
 * 32 GB RAM
 
+## Test Software
+Built in development mode, no optimization.
+
+Base commit Id: 6e617711db88f9e72343a203946bdb048618e062 (development branch of Linvail/keeperfx)
+
+Include these commits:
+* 8d5e3d9b8e9436803f322a00b7c85d274fa80ba8 (measure_logic_update_elapsed branch of Linvail/keeperfx)
+* Coming soon.
+
+
 ## Result:
 Base commit Id: 6e617711db88f9e72343a203946bdb048618e062 (development branch of Linvail/keeperfx)
 
