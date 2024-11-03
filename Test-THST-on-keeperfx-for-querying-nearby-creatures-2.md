@@ -38,10 +38,10 @@ Build in Release mode.
 Base commit Id: 50116406fbf4ceca9493c8e426f6cfd524633db7  (development branch of Linvail/keeperfx)
 
 ## Result
-After the change, the average time is **2198** microseconds (in the 349 game turns).
+After the change, the average time is **2198** microseconds (in the 349 game turn).
 
 If the turns/seconds is set to 20, we have 50 ms for each turn to process logic and drawing.
 
-We should not need to worry too much about the performance issue of ranged buffs.
+Now the logic part only takes 2.2 ms, We should not need to worry too much about the performance issue of ranged buffs.
 
 
