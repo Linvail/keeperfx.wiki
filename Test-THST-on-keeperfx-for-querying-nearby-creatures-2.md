@@ -37,10 +37,9 @@ Build in Release mode.
 
 Base commit Id: 50116406fbf4ceca9493c8e426f6cfd524633db7  (development branch of Linvail/keeperfx)
 
-Includes these commits:
-8d5e3d9b8e9436803f322a00b7c85d274fa80ba8
-a106651d2ba409d368eb2f4d738fbd65be815274
-
+Includes these branches:
+* measure_logic_update_elapsed
+* feature/battlefield-awareness
 
 ## Result
 After the change, the average time is **2198** microseconds (in the 349 game turn).
